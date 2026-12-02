@@ -7,10 +7,21 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Mi Pokédex</h1>
-    <p>Estos son algunos Pokémon obtenidos desde una API pública.</p>
 
-    <main id="pokemon-container"></main>
+    <header>
+        <h1>POKÉDEX</h1>
+        <p>Explorá y descubrí tus Pokémon favoritos</p>
+    </header>
+
+    <main>
+        <div class="buscador">
+            <input type="text" id="buscar" placeholder="Buscar Pokémon...">
+        </div>
+
+        <section id="pokemon-container">
+            <p class="cargando">Cargando Pokémon...</p>
+        </section>
+    </main>
 
     <script src="script.js"></script>
 </body>
