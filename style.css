@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #d62828;
+}
+
+#pokemon-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.pokemon {
+    background-color: white;
+    width: 160px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px #cccccc;
+}
+
+.pokemon img {
+    width: 120px;
+    height: 120px;
+}
+
+.pokemon h2 {
+    text-transform: capitalize;
+}
